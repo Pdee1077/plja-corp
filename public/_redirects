@@ -1,0 +1,4 @@
+# Pete approved 2026-11-30 9:31 AM ET: send the old Market Chatter board to Tipoff.
+# Leave public/live/* in the repo so this is recoverable. Query strings are preserved by Pages.
+/live    https://tipoff.analogarcade.net/chatter  301
+/live/*  https://tipoff.analogarcade.net/chatter  301

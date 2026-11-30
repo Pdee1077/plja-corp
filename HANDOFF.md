@@ -31,7 +31,9 @@
 - Do not sign into x.com in a browser.
 - Confirm before anything involving money, going live, deletions, or cancellations.
 
-## Tipoff home (proposed, not done yet)
+## Tipoff home (redirect live as of Nov 30, 2026)
 
-Pete decided on Nov 27, 2026 that Market Chatter's real home will be tipoff.analogarcade.net/chatter (Tipoff v2.4.0, a separate workstream). Do not add a chatter.* hostname. Once that Tipoff section is live, add a link on /live and /chatter to https://tipoff.analogarcade.net/chatter. A redirect can follow later. Do not redirect now.
+Pete decided on Nov 27, 2026 that Market Chatter's real home is https://tipoff.analogarcade.net/chatter. Do not add a chatter.* hostname.
+
+On Nov 30, 2026 at 9:31 AM ET Pete approved the redirect: `/live` and `/live/*` on plja-corp.pages.dev now 301 to https://tipoff.analogarcade.net/chatter, keeping the query string. The old `/live` files stay in the repo so this is recoverable. See `public/_redirects`.
 
