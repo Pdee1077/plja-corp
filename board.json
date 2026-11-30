@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-11-29T21:37-05:00",
- "updated_et": "Sunday, Nov 29, 2026, 9:37 PM ET",
+ "updated": "2026-11-30T07:25-05:00",
+ "updated_et": "Monday, Nov 30, 2026, 7:25 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -13,110 +13,14 @@
    "name": "World Liberty Financial (wlfi.club) USD",
    "group": "abnormal",
    "flags": [
-    "StockTwits talk 33.1x its 20-day normal",
-    "StockTwits building 7 days in a row"
+    "StockTwits talk 36.0x its 20-day normal"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 3,
-   "st_x_normal": 33.1,
-   "st_as_of": "2026-11-29T21:37-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "MELANIA-USD",
-   "name": "Melania Trump Parody (melania.world) USD",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits talk 4.6x its 20-day normal"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 21,
-   "st_x_normal": 4.6,
-   "st_as_of": "2026-11-29T21:37-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "RBLX",
-   "name": "Roblox Corporation",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 22,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-11-29T21:37-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 0,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "QQQM",
-   "name": "Invesco NASDAQ 100 ETF",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 13,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-11-29T21:37-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 0,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CDE",
-   "name": "Coeur Mining, Inc.",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 18,
-   "st_x_normal": 1.0,
-   "st_as_of": "2026-11-29T21:37-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "OXLC",
-   "name": "Oxford Lane Capital Corp.",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 14,
-   "st_x_normal": 0.6,
-   "st_as_of": "2026-11-29T21:37-05:00",
+   "st_rank": 11,
+   "st_x_normal": 36.0,
+   "st_as_of": "2026-11-30T07:25-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": null,
@@ -126,12 +30,280 @@
   {
    "sym": "TSLA",
    "name": "Tesla",
+   "group": "abnormal",
+   "flags": [
+    "Reddit 10.0x the day before",
+    "Reddit: new name"
+   ],
+   "reddit": 50,
+   "reddit_prev": 2,
+   "x24": 10.0,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "SLV",
+   "name": "iShares Silver Trust",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 6,
+   "st_x_normal": 1.0,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "NVDA",
+   "name": "NVIDIA",
+   "group": "abnormal",
+   "flags": [
+    "Reddit 5.3x the day before"
+   ],
+   "reddit": 244,
+   "reddit_prev": 46,
+   "x24": 5.3,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -0.0,
+   "vol": null,
+   "n24": 49,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "RTX",
+   "name": "Raytheon Technologies",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 1,
+   "reddit_prev": 4,
+   "x24": 0.2,
+   "st_rank": 28,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "V",
+   "name": "Visa Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 23,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "LUNR",
+   "name": "Intuitive Machines, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 19,
+   "st_x_normal": 0.6,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "XYZ",
+   "name": "Block, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 16,
+   "st_x_normal": 0.5,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": 2,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "MU",
+   "name": "Micron Technology",
+   "group": "abnormal",
+   "flags": [
+    "Reddit 3.3x the day before"
+   ],
+   "reddit": 50,
+   "reddit_prev": 15,
+   "x24": 3.3,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -0.0,
+   "vol": null,
+   "n24": 11,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorpor",
    "group": "faint",
    "flags": [
-    "Reddit 3.2x the day before"
+    "talk still 6.0x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 20,
+   "st_x_normal": 6.0,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "group": "faint",
+   "flags": [
+    "Reddit: new name"
+   ],
+   "reddit": 11,
+   "reddit_prev": 2,
+   "x24": 2.2,
+   "st_rank": 5,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "SKHY",
+   "name": "SK hynix Inc.",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 4,
+   "st_x_normal": 0.9,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "FUN",
+   "name": "Six Flags Entertainment Corpora",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 27,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "TOST",
+   "name": "Toast, Inc.",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 24,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "AMD",
+   "name": "AMD",
+   "group": "faint",
+   "flags": [
+    "Reddit 4.2x the day before"
+   ],
+   "reddit": 38,
+   "reddit_prev": 9,
+   "x24": 4.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "SCHD",
+   "name": "Schwab Strategic Trust - CSIM Schwab US ",
+   "group": "faint",
+   "flags": [
+    "Reddit 3.2x the day before",
+    "Reddit: new name"
    ],
    "reddit": 16,
-   "reddit_prev": 5,
+   "reddit_prev": 2,
    "x24": 3.2,
    "st_rank": null,
    "st_x_normal": null,
@@ -143,15 +315,15 @@
    "kind": "talk only"
   },
   {
-   "sym": "SCHD",
-   "name": "Schwab Strategic Trust - CSIM Schwab US ",
+   "sym": "SPCX",
+   "name": "SpaceX",
    "group": "faint",
    "flags": [
-    "Reddit 3.0x the day before"
+    "Reddit 3.1x the day before"
    ],
-   "reddit": 15,
-   "reddit_prev": 3,
-   "x24": 3.0,
+   "reddit": 34,
+   "reddit_prev": 11,
+   "x24": 3.1,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
@@ -162,19 +334,19 @@
    "kind": "talk only"
   },
   {
-   "sym": "FCF",
-   "name": "First Commonwealth Financial Corp",
+   "sym": "CADL",
+   "name": "Candel Therapeutics, Inc.",
    "group": "faint",
    "flags": [
-    "Reddit: new name"
+    "on StockTwits trending"
    ],
-   "reddit": 10,
-   "reddit_prev": 1,
-   "x24": 2.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 13,
+   "st_x_normal": 0.3,
+   "st_as_of": "2026-11-30T07:25-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
