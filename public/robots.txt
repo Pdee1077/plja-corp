@@ -1,4 +1,5 @@
 User-agent: *
+Allow: /$
 Allow: /daily/
 Allow: /chatter/
 Allow: /live/

@@ -430,7 +430,11 @@ def write_robots() -> None:
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         days = [d["date"] for d in mod.DAYS]
+    # Allow: /$ opens only the homepage. Disallow: / keeps every other path
+    # (about, products, contact, privacy, support) out. /live/ is a 301 to
+    # Tipoff, so it stays crawlable as a redirect but is not in the sitemap.
     robots = f"""User-agent: *
+Allow: /$
 Allow: /daily/
 Allow: /chatter/
 Allow: /live/
@@ -439,7 +443,7 @@ Disallow: /
 
 Sitemap: {SITE}/sitemap.xml
 """
-    urls = [f"{SITE}/chatter/", f"{SITE}/daily/"] + [f"{SITE}/daily/{d}/" for d in days] + [f"{SITE}/live/"]
+    urls = [f"{SITE}/", f"{SITE}/chatter/", f"{SITE}/daily/"] + [f"{SITE}/daily/{d}/" for d in days]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sitemap += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n"
     (PUBLIC / "robots.txt").write_text(robots, encoding="utf-8")
