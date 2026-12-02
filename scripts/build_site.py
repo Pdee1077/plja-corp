@@ -560,8 +560,8 @@ def nav_html(current: str) -> str:
     </nav>"""
 
 
-def layout(title: str, description: str, path: str, body: str, og_title: str | None = None, scripts: str = "", preload_mono: bool = False) -> str:
-    return theme.page(title=title, description=description, path=path, body=body, scripts=scripts, preload_mono=preload_mono)
+def layout(title: str, description: str, path: str, body: str, og_title: str | None = None, scripts: str = "", preload_mono: bool = False, robots: str | None = None) -> str:
+    return theme.page(title=title, description=description, path=path, body=body, scripts=scripts, preload_mono=preload_mono, robots=robots)
 
 
 def product_card(
@@ -1004,6 +1004,7 @@ def pages() -> dict[str, str]:
             "/",
             home_body,
             preload_mono=True,
+            robots="index,follow",
         ),
         "products/index.html": layout(
             "Products — PLJA Corp",
@@ -1080,7 +1081,11 @@ HEADERS = """# Security and cache headers for the preview site.
   Cache-Control: public, max-age=60
 """
 
+# Allow: /$ is only the homepage. Disallow: / still blocks every other path
+# (about, products, contact, privacy, support, and anything unpublished).
+# build_live.write_robots() rewrites this file at the end of a full build.
 ROBOTS = f"""User-agent: *
+Allow: /$
 Allow: /daily/
 Allow: /assets/
 Disallow: /
@@ -1090,6 +1095,7 @@ Sitemap: {SITE_ORIGIN}/sitemap.xml
 
 SITEMAP = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{SITE_ORIGIN}/</loc></url>
   <url><loc>{SITE_ORIGIN}/daily/</loc></url>
   <url><loc>{SITE_ORIGIN}/daily/2026-11-25/</loc></url>
 </urlset>
