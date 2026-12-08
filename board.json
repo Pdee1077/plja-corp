@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-07T23:39-05:00",
- "updated_et": "Monday, Dec 7, 2026, 11:39 PM ET",
+ "updated": "2026-12-08T11:00-05:00",
+ "updated_et": "Tuesday, Dec 8, 2026, 11:00 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,135 +9,403 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "TSLA",
-   "name": "Tesla",
+   "sym": "AGXI",
+   "name": "Ace Green Holdings, Inc. Common Stock",
    "group": "abnormal",
    "flags": [
-    "Reddit 22.0x the day before",
-    "Reddit 6.9x its own normal"
+    "StockTwits talk 84.7x its 20-day normal"
    ],
-   "reddit": 220,
-   "reddit_prev": 10,
-   "x24": 22.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -10.4,
-   "vol": 2.1,
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 16,
+   "st_x_normal": 84.7,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -38.5,
+   "vol": 23.9,
    "n24": 0,
    "nonews": true,
    "kind": "talk and price"
   },
   {
-   "sym": "SPCX",
-   "name": "SpaceX",
+   "sym": "TOL",
+   "name": "Toll Brothers",
    "group": "abnormal",
    "flags": [
-    "Reddit 10.9x the day before"
+    "StockTwits talk 25.5x its 20-day normal"
    ],
-   "reddit": 87,
-   "reddit_prev": 8,
-   "x24": 10.9,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -2.9,
-   "vol": 0.8,
-   "n24": 49,
-   "nonews": false,
-   "kind": "some of both"
-  },
-  {
-   "sym": "SPY",
-   "name": "SPDR S&amp;P 500 ETF Trust",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 4.8x the day before"
-   ],
-   "reddit": 257,
-   "reddit_prev": 54,
-   "x24": 4.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -1.0,
-   "vol": 0.8,
-   "n24": 19,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "NVDA",
-   "name": "NVIDIA",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 3.8x the day before"
-   ],
-   "reddit": 1239,
-   "reddit_prev": 322,
-   "x24": 3.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -5.7,
-   "vol": 1.6,
-   "n24": 47,
+   "reddit": 3,
+   "reddit_prev": 1,
+   "x24": 0.6,
+   "st_rank": 14,
+   "st_x_normal": 25.5,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -5.1,
+   "vol": 4.4,
+   "n24": 16,
    "nonews": false,
    "kind": "talk and price"
   },
   {
-   "sym": "MSTR",
-   "name": "MicroStrategy",
+   "sym": "SAIL",
+   "name": "SailPoint, Inc.",
    "group": "abnormal",
    "flags": [
-    "Reddit 3.6x its own normal"
+    "StockTwits talk 5.6x its 20-day normal"
    ],
-   "reddit": 75,
-   "reddit_prev": 41,
-   "x24": 1.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 1.0,
-   "vol": 1.9,
-   "n24": 30,
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 12,
+   "st_x_normal": 5.6,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 12.0,
+   "vol": 8.7,
+   "n24": 14,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "RBLX",
+   "name": "Roblox",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 4.2x its 20-day normal"
+   ],
+   "reddit": 3,
+   "reddit_prev": 1,
+   "x24": 0.6,
+   "st_rank": 11,
+   "st_x_normal": 4.2,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 3.4,
+   "vol": 1.3,
+   "n24": 11,
    "nonews": false,
    "kind": "some of both"
   },
   {
-   "sym": "META",
-   "name": "Meta Platforms (Facebook)",
+   "sym": "LULU",
+   "name": "lululemon athletica",
+   "group": "abnormal",
+   "flags": [
+    "Reddit 3.4x its own normal"
+   ],
+   "reddit": 17,
+   "reddit_prev": 6,
+   "x24": 2.8,
+   "st_rank": 17,
+   "st_x_normal": 2.4,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 0.2,
+   "vol": 1.4,
+   "n24": 16,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "OCUL",
+   "name": "Ocular Therapeutix, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 2.5x its 20-day normal"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 8,
+   "st_x_normal": 2.5,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -0.0,
+   "vol": 2.6,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "XE",
+   "name": "X-Energy, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 2.0x its 20-day normal"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 7,
+   "st_x_normal": 2.0,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -6.3,
+   "vol": 1.9,
+   "n24": 2,
+   "nonews": true,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "COGT",
+   "name": "Cogent Biosciences, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 2.0x its 20-day normal"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 21,
+   "st_x_normal": 2.0,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -30.4,
+   "vol": 22.8,
+   "n24": 14,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "UBER",
+   "name": "Uber",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits building 7 days in a row",
+    "new on StockTwits trending"
+   ],
+   "reddit": 2,
+   "reddit_prev": 1,
+   "x24": 0.4,
+   "st_rank": 13,
+   "st_x_normal": 1.4,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -2.2,
+   "vol": 1.5,
+   "n24": 15,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "VRT",
+   "name": "Vertiv Holdings",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 1,
+   "reddit_prev": 1,
+   "x24": 0.2,
+   "st_rank": 6,
+   "st_x_normal": 1.3,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -2.1,
+   "vol": 0.8,
+   "n24": 11,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "CVNA",
+   "name": "Carvana Co.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 5,
+   "st_x_normal": 1.0,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 2.3,
+   "vol": 1.3,
+   "n24": 0,
+   "nonews": true,
+   "kind": "some of both"
+  },
+  {
+   "sym": "ALGO-USD",
+   "name": "Algorand USD",
    "group": "faint",
    "flags": [
-    "Reddit 8.6x the day before"
+    "talk still 11.7x normal from earlier, not rising today"
    ],
-   "reddit": 43,
-   "reddit_prev": 5,
-   "x24": 8.6,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 4.0,
-   "vol": 0.8,
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 26,
+   "st_x_normal": 11.7,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -8.7,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "NET",
+   "name": "Cloudflare",
+   "group": "faint",
+   "flags": [
+    "talk still 4.9x normal from earlier, not rising today"
+   ],
+   "reddit": 8,
+   "reddit_prev": 6,
+   "x24": 1.3,
+   "st_rank": 20,
+   "st_x_normal": 4.9,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 5.0,
+   "vol": 1.6,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "CRDO",
+   "name": "Credo Technology",
+   "group": "faint",
+   "flags": [
+    "talk still 4.8x normal from earlier, not rising today"
+   ],
+   "reddit": 2,
+   "reddit_prev": 0,
+   "x24": 0.4,
+   "st_rank": 2,
+   "st_x_normal": 4.8,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -6.1,
+   "vol": 1.6,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "S",
+   "name": "SentinelOne, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 3.8x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 19,
+   "st_x_normal": 3.8,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 4.7,
+   "vol": 2.3,
    "n24": null,
    "nonews": false,
    "kind": "some of both"
   },
   {
-   "sym": "GOOGL",
-   "name": "Alphabet (Google)",
+   "sym": "IBM",
+   "name": "IBM",
    "group": "faint",
    "flags": [
-    "Reddit 6.6x the day before"
+    "talk still 3.1x normal from earlier, not rising today"
    ],
-   "reddit": 33,
-   "reddit_prev": 4,
-   "x24": 6.6,
+   "reddit": 4,
+   "reddit_prev": 2,
+   "x24": 0.8,
+   "st_rank": 29,
+   "st_x_normal": 3.1,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": 3.5,
+   "vol": 1.2,
+   "n24": null,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "NNE",
+   "name": "Nano Nuclear Energy Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 2.6x normal from earlier, not rising today",
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 9,
+   "st_x_normal": 2.6,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -7.6,
+   "vol": 2.3,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "ASST",
+   "name": "Strive, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 2.2x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 27,
+   "st_x_normal": 2.2,
+   "st_as_of": "2026-12-08T11:00-05:00",
+   "d1": -7.5,
+   "vol": 1.9,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "IP",
+   "name": "International Paper",
+   "group": "faint",
+   "flags": [
+    "Reddit 3.2x the day before"
+   ],
+   "reddit": 19,
+   "reddit_prev": 6,
+   "x24": 3.2,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": 0.8,
-   "vol": 0.8,
+   "d1": -6.1,
+   "vol": 1.6,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "RDDT",
+   "name": "Reddit",
+   "group": "faint",
+   "flags": [
+    "Reddit 3.1x the day before"
+   ],
+   "reddit": 22,
+   "reddit_prev": 7,
+   "x24": 3.1,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -2.1,
+   "vol": 0.5,
+   "n24": null,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "AGI",
+   "name": "Alamos Gold",
+   "group": "faint",
+   "flags": [
+    "Reddit 3.0x the day before",
+    "Reddit: new name"
+   ],
+   "reddit": 15,
+   "reddit_prev": 2,
+   "x24": 3.0,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -1.6,
+   "vol": 0.7,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
@@ -147,193 +415,38 @@
    "name": "Oracle",
    "group": "faint",
    "flags": [
-    "Reddit 6.4x the day before",
-    "Reddit 6.4x its own normal"
+    "Reddit 5.5x its own normal"
    ],
-   "reddit": 32,
-   "reddit_prev": 5,
-   "x24": 6.4,
+   "reddit": 30,
+   "reddit_prev": 11,
+   "x24": 2.7,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -2.8,
-   "vol": 1.1,
-   "n24": null,
-   "nonews": false,
-   "kind": "some of both"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "group": "faint",
-   "flags": [
-    "Reddit 5.4x the day before"
-   ],
-   "reddit": 27,
-   "reddit_prev": 4,
-   "x24": 5.4,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 1.0,
-   "vol": 0.7,
+   "d1": -0.3,
+   "vol": 1.2,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
+   "sym": "ASML",
+   "name": "ASML",
    "group": "faint",
    "flags": [
-    "Reddit 5.2x the day before"
-   ],
-   "reddit": 26,
-   "reddit_prev": 4,
-   "x24": 5.2,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 1.9,
-   "vol": 0.9,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "RDDT",
-   "name": "Reddit",
-   "group": "faint",
-   "flags": [
-    "Reddit 4.2x the day before",
     "Reddit: new name"
    ],
-   "reddit": 21,
+   "reddit": 12,
    "reddit_prev": 1,
-   "x24": 4.2,
+   "x24": 2.4,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.8,
-   "vol": 0.9,
+   "d1": -0.2,
+   "vol": 1.2,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
-  },
-  {
-   "sym": "LULU",
-   "name": "lululemon athletica",
-   "group": "faint",
-   "flags": [
-    "Reddit 4.0x the day before",
-    "Reddit 4.0x its own normal"
-   ],
-   "reddit": 20,
-   "reddit_prev": 3,
-   "x24": 4.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -5.5,
-   "vol": 1.1,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk and price"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.9x the day before"
-   ],
-   "reddit": 27,
-   "reddit_prev": 7,
-   "x24": 3.9,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -2.2,
-   "vol": 0.9,
-   "n24": null,
-   "nonews": false,
-   "kind": "some of both"
-  },
-  {
-   "sym": "GME",
-   "name": "GameStop",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.8x the day before"
-   ],
-   "reddit": 19,
-   "reddit_prev": 3,
-   "x24": 3.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 2.0,
-   "vol": 0.8,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.8x the day before"
-   ],
-   "reddit": 19,
-   "reddit_prev": 5,
-   "x24": 3.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -19.2,
-   "vol": 0.7,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk and price"
-  },
-  {
-   "sym": "YOU",
-   "name": "CLEAR Secure",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.7x the day before"
-   ],
-   "reddit": 33,
-   "reddit_prev": 9,
-   "x24": 3.7,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.4,
-   "vol": 0.7,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "IP",
-   "name": "International Paper",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.6x the day before"
-   ],
-   "reddit": 18,
-   "reddit_prev": 5,
-   "x24": 3.6,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -2.1,
-   "vol": 2.3,
-   "n24": null,
-   "nonews": false,
-   "kind": "some of both"
   }
  ]
 }
