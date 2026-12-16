@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-15T03:31-05:00",
- "updated_et": "Tuesday, Dec 15, 2026, 3:31 AM ET",
+ "updated": "2026-12-15T22:54-05:00",
+ "updated_et": "Tuesday, Dec 15, 2026, 10:54 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,277 +9,218 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "ORCL",
-   "name": "Oracle",
+   "sym": "KOD",
+   "name": "Kodiak Sciences Inc",
    "group": "abnormal",
    "flags": [
-    "StockTwits talk 2.3x its 20-day normal",
-    "Reddit 18.8x the day before",
-    "Reddit 22.7x its own normal"
-   ],
-   "reddit": 375,
-   "reddit_prev": 20,
-   "x24": 18.8,
-   "st_rank": 6,
-   "st_x_normal": 2.3,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 47,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "BHC",
-   "name": "Bausch Health Companies Inc.",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 5 days in a row"
+    "StockTwits talk 4.4x its 20-day normal"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 13,
-   "st_x_normal": 4.3,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": 0.0,
+   "st_rank": 17,
+   "st_x_normal": 4.4,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": 3.4,
+   "vol": null,
+   "n24": 14,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 14,
+   "st_x_normal": 4.4,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -1.1,
+   "vol": null,
+   "n24": 6,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "GOOG",
+   "name": "Alphabet (Google)",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits building 6 days in a row"
+   ],
+   "reddit": 80,
+   "reddit_prev": 33,
+   "x24": 2.4,
+   "st_rank": 7,
+   "st_x_normal": 1.8,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -1.6,
+   "vol": null,
+   "n24": 44,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PRAX",
+   "name": "Praxis Precision Medicines, Inc",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 2.5x its 20-day normal"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 12,
+   "st_x_normal": 2.5,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": 7.0,
    "vol": null,
    "n24": 1,
    "nonews": true,
-   "kind": "talk only"
+   "kind": "talk and price"
   },
   {
-   "sym": "NFLX",
-   "name": "Netflix",
+   "sym": "BYND",
+   "name": "Beyond Meat",
    "group": "abnormal",
    "flags": [
-    "StockTwits talk 2.0x its 20-day normal"
+    "Reddit 10.2x the day before",
+    "Reddit 10.2x its own normal"
    ],
-   "reddit": 14,
-   "reddit_prev": 4,
-   "x24": 2.8,
-   "st_rank": 4,
-   "st_x_normal": 2.0,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 13,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CRSP",
-   "name": "CRISPR Therapeutics AG",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 4 days in a row"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 11,
-   "st_x_normal": 2.0,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 3,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "TSLA",
-   "name": "Tesla",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 5.8x the day before"
-   ],
-   "reddit": 58,
-   "reddit_prev": 10,
-   "x24": 5.8,
+   "reddit": 51,
+   "reddit_prev": 3,
+   "x24": 10.2,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
+   "d1": 36.2,
    "vol": null,
-   "n24": 40,
-   "nonews": false,
-   "kind": "talk only"
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk and price"
   },
   {
-   "sym": "DIS",
-   "name": "Walt Disney",
+   "sym": "SOFI",
+   "name": "SoFi",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
    ],
    "reddit": 2,
-   "reddit_prev": 0,
+   "reddit_prev": 1,
    "x24": 0.4,
-   "st_rank": 24,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": -0.0,
+   "st_rank": 4,
+   "st_x_normal": 1.3,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -3.3,
    "vol": null,
-   "n24": 5,
+   "n24": 15,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "some of both"
   },
   {
-   "sym": "SPY",
-   "name": "SPDR S&amp;P 500 ETF Trust",
+   "sym": "ASTS",
+   "name": "AST SpaceMobile",
    "group": "abnormal",
    "flags": [
-    "Reddit 4.8x the day before"
+    "new on StockTwits trending"
    ],
-   "reddit": 380,
-   "reddit_prev": 79,
-   "x24": 4.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
+   "reddit": 19,
+   "reddit_prev": 28,
+   "x24": 0.7,
+   "st_rank": 9,
+   "st_x_normal": 0.9,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -1.9,
    "vol": null,
-   "n24": 17,
+   "n24": 4,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "MU",
-   "name": "Micron Technology",
+   "sym": "CAR",
+   "name": "Avis Budget Group, Inc.",
    "group": "abnormal",
    "flags": [
-    "Reddit 3.5x the day before"
-   ],
-   "reddit": 179,
-   "reddit_prev": 51,
-   "x24": 3.5,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
-   "n24": 49,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "QQQ",
-   "name": "Invesco QQQ ETF",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 3.2x the day before"
-   ],
-   "reddit": 113,
-   "reddit_prev": 35,
-   "x24": 3.2,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
-   "vol": null,
-   "n24": 10,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "DTE",
-   "name": "DTE Energy",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 3.2x the day before"
-   ],
-   "reddit": 71,
-   "reddit_prev": 22,
-   "x24": 3.2,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
-   "vol": null,
-   "n24": 7,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AGXI",
-   "name": "Ace Green Holdings, Inc.",
-   "group": "faint",
-   "flags": [
-    "talk still 21.1x normal from earlier, not rising today"
+    "new on StockTwits trending"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 21,
-   "st_x_normal": 21.1,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": 0.0,
+   "st_rank": 20,
+   "st_x_normal": 0.3,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -2.1,
    "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
+   "n24": 0,
+   "nonews": true,
+   "kind": "some of both"
   },
   {
-   "sym": "NU",
-   "name": "Nu Holdings Ltd.",
+   "sym": "ORCL",
+   "name": "Oracle",
+   "group": "abnormal",
+   "flags": [
+    "Reddit 8.6x its own normal"
+   ],
+   "reddit": 146,
+   "reddit_prev": 374,
+   "x24": 0.4,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 9.9,
+   "vol": null,
+   "n24": 45,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "CHWY",
+   "name": "Chewy, Inc.",
    "group": "faint",
    "flags": [
-    "talk still 2.2x normal from earlier, not rising today"
+    "talk still 13.1x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 27,
-   "st_x_normal": 2.2,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": 0.0,
+   "st_rank": 22,
+   "st_x_normal": 13.1,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -5.3,
    "vol": null,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "talk and price"
   },
   {
-   "sym": "ET",
-   "name": "Energy Transfer Partners",
+   "sym": "GS",
+   "name": "Goldman Sachs",
    "group": "faint",
    "flags": [
-    "Reddit 9.4x the day before",
     "Reddit: new name"
    ],
-   "reddit": 47,
-   "reddit_prev": 2,
-   "x24": 9.4,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
+   "reddit": 11,
+   "reddit_prev": 0,
+   "x24": 2.2,
+   "st_rank": 24,
+   "st_x_normal": 1.3,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -0.6,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "group": "faint",
-   "flags": [
-    "Reddit 7.6x the day before"
-   ],
-   "reddit": 38,
-   "reddit_prev": 3,
-   "x24": 7.6,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "WULF",
-   "name": "TeraWulf Inc.",
+   "sym": "SKHY",
+   "name": "SK hynix Inc.",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -287,136 +228,97 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 28,
-   "st_x_normal": 1.5,
-   "st_as_of": "2026-12-15T03:31-05:00",
-   "d1": -0.0,
+   "st_rank": 11,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": -5.4,
    "vol": null,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "talk and price"
   },
   {
-   "sym": "FCF",
-   "name": "First Commonwealth Financial Corp",
+   "sym": "DOW",
+   "name": "Dow",
    "group": "faint",
    "flags": [
-    "Reddit 5.8x the day before",
+    "Reddit 4.4x the day before",
     "Reddit: new name",
-    "Reddit 5.8x its own normal"
+    "Reddit 4.4x its own normal"
    ],
-   "reddit": 29,
+   "reddit": 22,
    "reddit_prev": 1,
-   "x24": 5.8,
+   "x24": 4.4,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
+   "d1": -1.5,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "AM",
-   "name": "Antero Midstream",
+   "sym": "FCEL",
+   "name": "FuelCell Energy, Inc.",
    "group": "faint",
    "flags": [
-    "Reddit 5.6x the day before"
+    "on StockTwits trending"
    ],
-   "reddit": 28,
-   "reddit_prev": 4,
-   "x24": 5.6,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 18,
+   "st_x_normal": 0.6,
+   "st_as_of": "2026-12-15T22:54-05:00",
+   "d1": 0.8,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "IT",
-   "name": "Gartner",
-   "group": "faint",
-   "flags": [
-    "Reddit 5.0x the day before"
-   ],
-   "reddit": 25,
-   "reddit_prev": 4,
-   "x24": 5.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "IQ",
-   "name": "iQIYI",
-   "group": "faint",
-   "flags": [
-    "Reddit 4.2x the day before"
-   ],
-   "reddit": 21,
-   "reddit_prev": 5,
-   "x24": 4.2,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
+   "sym": "SOXX",
+   "name": "BlackRock Institutional Trust Company N.",
    "group": "faint",
    "flags": [
     "Reddit 3.6x the day before",
-    "Reddit: new name"
+    "Reddit 3.3x its own normal"
    ],
    "reddit": 18,
-   "reddit_prev": 2,
+   "reddit_prev": 5,
    "x24": 3.6,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
+   "d1": -0.7,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "GLD",
-   "name": "SSgA SPDR Gold Shares",
+   "sym": "NYT",
+   "name": "New York Times",
    "group": "faint",
    "flags": [
-    "Reddit 3.0x the day before",
-    "Reddit: new name"
+    "Reddit 3.4x the day before"
    ],
-   "reddit": 15,
-   "reddit_prev": 1,
-   "x24": 3.0,
+   "reddit": 17,
+   "reddit_prev": 4,
+   "x24": 3.4,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": 0.0,
+   "d1": -2.2,
    "vol": null,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "some of both"
   },
   {
-   "sym": "INTC",
-   "name": "Intel",
+   "sym": "DJT",
+   "name": "Trump Media &amp; Technology Group",
    "group": "faint",
    "flags": [
     "Reddit: new name"
@@ -427,7 +329,45 @@
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
+   "d1": -3.9,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "SOXS",
+   "name": "Direxion Shares ETF Trust - Direxion Dai",
+   "group": "faint",
+   "flags": [
+    "Reddit: new name"
+   ],
+   "reddit": 11,
+   "reddit_prev": 1,
+   "x24": 2.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 1.9,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "AGI",
+   "name": "Alamos Gold",
+   "group": "faint",
+   "flags": [
+    "Reddit 3.1x its own normal"
+   ],
+   "reddit": 22,
+   "reddit_prev": 18,
+   "x24": 1.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -0.1,
    "vol": null,
    "n24": null,
    "nonews": false,
