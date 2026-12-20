@@ -1,32 +1,13 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-19T16:59-05:00",
- "updated_et": "Saturday, Dec 19, 2026, 4:59 PM ET",
+ "updated": "2026-12-19T19:46-05:00",
+ "updated_et": "Saturday, Dec 19, 2026, 7:46 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
  "stale_after_minutes": 90,
  "refresh_minutes": 15,
  "rows": [
-  {
-   "sym": "MLYS",
-   "name": "Mineralys Therapeutics, Inc.",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 4 days in a row"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 13,
-   "st_x_normal": 2.5,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
   {
    "sym": "TRLV",
    "name": "Trulieve Cannabis Corp. Subordi",
@@ -42,79 +23,22 @@
    "st_as_of": "2026-12-19T13:54-05:00",
    "d1": -0.0,
    "vol": null,
-   "n24": 3,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CHTR",
-   "name": "Charter Communications",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": 29,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "FISV",
-   "name": "Fiserv, Inc.",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 6,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "HRL",
-   "name": "Hormel Foods Corporation",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 7,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": 0.0,
-   "vol": null,
    "n24": 0,
    "nonews": true,
    "kind": "talk only"
   },
   {
-   "sym": "LUMN",
-   "name": "Lumen Technologies, Inc.",
+   "sym": "MLYS",
+   "name": "Mineralys Therapeutics, Inc.",
    "group": "abnormal",
    "flags": [
-    "new on StockTwits trending"
+    "StockTwits building 4 days in a row"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 30,
-   "st_x_normal": 0.5,
+   "st_rank": null,
+   "st_x_normal": 2.5,
    "st_as_of": "2026-12-19T16:59-05:00",
    "d1": -0.0,
    "vol": null,
@@ -123,18 +47,18 @@
    "kind": "talk only"
   },
   {
-   "sym": "DKS",
-   "name": "Dick's Sporting Goods",
+   "sym": "XLE",
+   "name": "State Street Energy Select Sect",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
    ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": 9,
-   "st_x_normal": 0.5,
-   "st_as_of": "2026-12-19T16:59-05:00",
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 5,
+   "st_x_normal": 1.0,
+   "st_as_of": "2026-12-19T19:46-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": 0,
@@ -146,15 +70,53 @@
    "name": "Jabil Inc.",
    "group": "faint",
    "flags": [
-    "talk still 41.1x normal from earlier, not rising today"
+    "talk still 41.6x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": null,
-   "st_x_normal": 41.1,
-   "st_as_of": "2026-12-19T13:54-05:00",
+   "st_rank": 9,
+   "st_x_normal": 41.6,
+   "st_as_of": "2026-12-19T19:46-05:00",
    "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "WOLF",
+   "name": "Wolfspeed, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 15.0x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 25,
+   "st_x_normal": 15.0,
+   "st_as_of": "2026-12-19T19:46-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "LEGN",
+   "name": "Legend Biotech Corporation",
+   "group": "faint",
+   "flags": [
+    "talk still 5.9x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 13,
+   "st_x_normal": 5.9,
+   "st_as_of": "2026-12-19T19:46-05:00",
+   "d1": -0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -189,9 +151,28 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 18,
+   "st_rank": null,
    "st_x_normal": 3.7,
    "st_as_of": "2026-12-19T16:59-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "AZN",
+   "name": "AstraZeneca PLC",
+   "group": "faint",
+   "flags": [
+    "talk still 2.7x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 7,
+   "st_x_normal": 2.7,
+   "st_as_of": "2026-12-19T19:46-05:00",
    "d1": -0.0,
    "vol": null,
    "n24": null,
@@ -208,10 +189,67 @@
    "reddit": 1,
    "reddit_prev": 1,
    "x24": 0.2,
-   "st_rank": 21,
+   "st_rank": null,
    "st_x_normal": 3.0,
    "st_as_of": "2026-12-19T16:59-05:00",
    "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PFE",
+   "name": "Pfizer",
+   "group": "faint",
+   "flags": [
+    "talk still 2.3x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 0,
+   "x24": 0.2,
+   "st_rank": 17,
+   "st_x_normal": 2.3,
+   "st_as_of": "2026-12-19T19:46-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "NVAX",
+   "name": "Novavax, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 2.2x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 30,
+   "st_x_normal": 2.2,
+   "st_as_of": "2026-12-19T19:46-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "XLF",
+   "name": "State Street Financial Select S",
+   "group": "faint",
+   "flags": [
+    "talk still 2.1x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 24,
+   "st_x_normal": 2.1,
+   "st_as_of": "2026-12-19T19:46-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -222,13 +260,12 @@
    "name": "NEOS Nasdaq 100 High Income ETF",
    "group": "faint",
    "flags": [
-    "talk still 2.3x normal from earlier, not rising today",
-    "on StockTwits trending"
+    "talk still 2.3x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 3,
+   "st_rank": null,
    "st_x_normal": 2.3,
    "st_as_of": "2026-12-19T16:59-05:00",
    "d1": 0.0,
@@ -245,69 +282,11 @@
     "talk still 2.1x normal from earlier, not rising today"
    ],
    "reddit": 14,
-   "reddit_prev": 36,
+   "reddit_prev": 38,
    "x24": 0.4,
    "st_rank": null,
    "st_x_normal": 2.1,
    "st_as_of": "2026-12-19T13:54-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AEHR",
-   "name": "Aehr Test Systems",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 16,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "APPS",
-   "name": "Digital Turbine, Inc.",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 27,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-19T16:59-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "FA",
-   "name": "First Advantage",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.8x the day before",
-    "Reddit: new name"
-   ],
-   "reddit": 19,
-   "reddit_prev": 0,
-   "x24": 3.8,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
    "d1": 0.0,
    "vol": null,
    "n24": null,
