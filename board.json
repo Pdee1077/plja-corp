@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-24T02:18-05:00",
- "updated_et": "Thursday, Dec 24, 2026, 2:18 AM ET",
+ "updated": "2026-12-24T09:56-05:00",
+ "updated_et": "Thursday, Dec 24, 2026, 9:56 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,24 +9,80 @@
  "refresh_minutes": 15,
  "rows": [
   {
+   "sym": "MP",
+   "name": "MP Materials",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits talk 8.4x its 20-day normal",
+    "StockTwits building 4 days in a row"
+   ],
+   "reddit": 10,
+   "reddit_prev": 7,
+   "x24": 1.4,
+   "st_rank": 16,
+   "st_x_normal": 8.4,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": -5.5,
+   "vol": 10.2,
+   "n24": 27,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
    "sym": "USAR",
    "name": "USA Rare Earth",
    "group": "abnormal",
    "flags": [
-    "StockTwits talk 4.9x its 20-day normal",
-    "Reddit 3.8x the day before",
-    "Reddit 3.8x its own normal"
+    "StockTwits talk 4.5x its 20-day normal"
    ],
-   "reddit": 19,
-   "reddit_prev": 5,
-   "x24": 3.8,
+   "reddit": 12,
+   "reddit_prev": 10,
+   "x24": 1.2,
    "st_rank": 5,
-   "st_x_normal": 4.9,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 20,
+   "st_x_normal": 4.5,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": -4.5,
+   "vol": 11.4,
+   "n24": 26,
    "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "WYFI",
+   "name": "WhiteFiber, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits building 4 days in a row"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 4,
+   "st_x_normal": 1.5,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": -16.0,
+   "vol": 10.0,
+   "n24": 6,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "DECK",
+   "name": "Deckers Outdoor Corporation",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 19,
+   "st_x_normal": 0.6,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": 0.2,
+   "vol": 0.5,
+   "n24": 0,
+   "nonews": true,
    "kind": "talk only"
   },
   {
@@ -34,131 +90,74 @@
    "name": "Amazon",
    "group": "abnormal",
    "flags": [
-    "Reddit 3.6x the day before",
-    "Reddit 5.8x its own normal"
+    "Reddit 3.3x the day before",
+    "Reddit 5.3x its own normal"
    ],
-   "reddit": 76,
-   "reddit_prev": 21,
-   "x24": 3.6,
-   "st_rank": 11,
-   "st_x_normal": 1.1,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": 0.0,
-   "vol": null,
+   "reddit": 72,
+   "reddit_prev": 22,
+   "x24": 3.3,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 0.3,
+   "vol": 0.9,
    "n24": 47,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "AAOI",
-   "name": "Applied Optoelectronics, Inc.",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 10,
-   "st_x_normal": 1.4,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 2,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "WMT",
-   "name": "Walmart",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": 9,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 17,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "PYPL",
-   "name": "PayPal",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 1,
-   "reddit_prev": 0,
-   "x24": 0.2,
-   "st_rank": 25,
-   "st_x_normal": 0.4,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 2,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "SPCX",
-   "name": "SpaceX",
-   "group": "abnormal",
-   "flags": [
-    "Reddit 3.2x its own normal"
-   ],
-   "reddit": 98,
-   "reddit_prev": 69,
-   "x24": 1.4,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
-   "n24": 50,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CCL",
-   "name": "Carnival Corporation Ltd.",
+   "sym": "KODK",
+   "name": "Eastman Kodak Company",
    "group": "faint",
    "flags": [
-    "talk still 3.5x normal from earlier, not rising today"
+    "talk still 5.1x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 6,
-   "st_x_normal": 3.5,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": 0.0,
-   "vol": null,
+   "st_rank": 25,
+   "st_x_normal": 5.1,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": 1.8,
+   "vol": 2.5,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "some of both"
   },
   {
-   "sym": "FPS",
-   "name": "Forgent Power Solutions, Inc.",
+   "sym": "AGLT",
+   "name": "Agility Robotics, Inc.",
    "group": "faint",
    "flags": [
-    "on StockTwits trending"
+    "talk still 4.0x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 20,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-24T02:18-05:00",
-   "d1": 0.0,
-   "vol": null,
+   "st_rank": 21,
+   "st_x_normal": 4.0,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": 19.6,
+   "vol": 10.2,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "LRCX",
+   "name": "Lam Research",
+   "group": "faint",
+   "flags": [
+    "talk still 2.1x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 5,
+   "x24": 0.2,
+   "st_rank": 11,
+   "st_x_normal": 2.1,
+   "st_as_of": "2026-12-24T09:56-05:00",
+   "d1": -0.2,
+   "vol": 0.5,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
@@ -168,19 +167,20 @@
    "name": "GoPro",
    "group": "faint",
    "flags": [
+    "Reddit 4.2x the day before",
     "Reddit: new name"
    ],
-   "reddit": 14,
+   "reddit": 21,
    "reddit_prev": 1,
-   "x24": 2.8,
+   "x24": 4.2,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
+   "d1": -4.4,
+   "vol": 25.8,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "talk and price"
   },
   {
    "sym": "BABA",
@@ -195,11 +195,11 @@
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
+   "d1": 0.8,
+   "vol": 2.0,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": "some of both"
   }
  ]
 }
