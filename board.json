@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-25T09:41-05:00",
- "updated_et": "Friday, Dec 25, 2026, 9:41 AM ET",
+ "updated": "2026-12-25T15:15-05:00",
+ "updated_et": "Friday, Dec 25, 2026, 3:15 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,27 +9,8 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "AGLT",
-   "name": "Agility Robotics, Inc.",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 5 days in a row"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 4,
-   "st_x_normal": 4.9,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AXP",
-   "name": "American Express Company",
+   "sym": "LYFT",
+   "name": "Lyft, Inc.",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
@@ -37,12 +18,145 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 2,
+   "st_rank": 22,
    "st_x_normal": 0.7,
-   "st_as_of": "2026-12-25T09:41-05:00",
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 1,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 19,
+   "st_x_normal": 0.3,
+   "st_as_of": "2026-12-25T15:15-05:00",
    "d1": -0.0,
    "vol": null,
-   "n24": 6,
+   "n24": 2,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PNUT-USD",
+   "name": "Peanut the Squirrel USD",
+   "group": "faint",
+   "flags": [
+    "talk still 46.7x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 10,
+   "st_x_normal": 46.7,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": -29.5,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "UUUU",
+   "name": "Energy Fuels",
+   "group": "faint",
+   "flags": [
+    "talk still 5.7x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 5,
+   "x24": 0.2,
+   "st_rank": 24,
+   "st_x_normal": 5.7,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 4.5x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 15,
+   "st_x_normal": 4.5,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "ASML",
+   "name": "ASML",
+   "group": "faint",
+   "flags": [
+    "talk still 2.4x normal from earlier, not rising today"
+   ],
+   "reddit": 2,
+   "reddit_prev": 1,
+   "x24": 0.4,
+   "st_rank": 20,
+   "st_x_normal": 2.4,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "MO",
+   "name": "Altria Group",
+   "group": "faint",
+   "flags": [
+    "talk still 2.0x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 1,
+   "x24": 0.2,
+   "st_rank": 14,
+   "st_x_normal": 2.0,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorpor",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 5,
+   "st_x_normal": 1.7,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
@@ -53,10 +167,10 @@
    "flags": [
     "Reddit: new name"
    ],
-   "reddit": 11,
-   "reddit_prev": 1,
-   "x24": 2.2,
-   "st_rank": 1,
+   "reddit": 10,
+   "reddit_prev": 2,
+   "x24": 2.0,
+   "st_rank": null,
    "st_x_normal": 1.1,
    "st_as_of": "2026-12-25T09:41-05:00",
    "d1": -0.0,
@@ -66,8 +180,8 @@
    "kind": "talk only"
   },
   {
-   "sym": "WAAREERTL.NSE",
-   "name": "",
+   "sym": "DASH",
+   "name": "DoorDash, Inc.",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -75,18 +189,18 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 28,
+   "st_rank": 3,
    "st_x_normal": 1.0,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": null,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
-   "kind": ""
+   "kind": "talk only"
   },
   {
-   "sym": "HBAR-USD",
-   "name": "Hedera USD",
+   "sym": "KHC",
+   "name": "The Kraft Heinz Company",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -94,18 +208,18 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 8,
+   "st_rank": 17,
    "st_x_normal": 0.9,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": -1.2,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "ARWR",
-   "name": "Arrowhead Pharmaceuticals, Inc.",
+   "sym": "MSTU",
+   "name": "T-Rex 2X Long MSTR Daily Target",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -113,56 +227,37 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 19,
+   "st_rank": 13,
+   "st_x_normal": 0.9,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "CRVS",
+   "name": "Corvus Pharmaceuticals, Inc.",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 4,
    "st_x_normal": 0.8,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": -0.0,
+   "st_as_of": "2026-12-25T15:15-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "LUNC-USD",
-   "name": "Terra Classic USD",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 6,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": -1.2,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "TATAPOWER.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 29,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "BTC",
-   "name": "Grayscale Bitcoin Mini Trust (B",
+   "sym": "TGTX",
+   "name": "TG Therapeutics, Inc.",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -171,105 +266,9 @@
    "reddit_prev": null,
    "x24": null,
    "st_rank": 27,
-   "st_x_normal": 0.5,
-   "st_as_of": "2026-12-25T09:41-05:00",
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-12-25T15:15-05:00",
    "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "XRX",
-   "name": "Xerox",
-   "group": "faint",
-   "flags": [
-    "Reddit 3.5x the day before",
-    "Reddit 4.2x its own normal"
-   ],
-   "reddit": 21,
-   "reddit_prev": 6,
-   "x24": 3.5,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "SYNGENE.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 30,
-   "st_x_normal": 0.3,
-   "st_as_of": "2026-12-25T09:41-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "RKLB",
-   "name": "Rocket Lab USA",
-   "group": "faint",
-   "flags": [
-    "Reddit: new name"
-   ],
-   "reddit": 11,
-   "reddit_prev": 1,
-   "x24": 2.2,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "IONQ",
-   "name": "IonQ",
-   "group": "faint",
-   "flags": [
-    "Reddit: new name"
-   ],
-   "reddit": 10,
-   "reddit_prev": 0,
-   "x24": 2.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "group": "faint",
-   "flags": [
-    "Reddit: new name"
-   ],
-   "reddit": 10,
-   "reddit_prev": 2,
-   "x24": 2.0,
-   "st_rank": null,
-   "st_x_normal": null,
-   "st_as_of": null,
-   "d1": -1.1,
    "vol": null,
    "n24": null,
    "nonews": false,
