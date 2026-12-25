@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-24T15:33-05:00",
- "updated_et": "Thursday, Dec 24, 2026, 3:33 PM ET",
+ "updated": "2026-12-24T19:39-05:00",
+ "updated_et": "Thursday, Dec 24, 2026, 7:39 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -10,41 +10,22 @@
  "rows": [
   {
    "sym": "MP",
-   "name": "MP Materials",
+   "name": "MP Materials Corp.",
    "group": "abnormal",
    "flags": [
-    "StockTwits talk 9.8x its 20-day normal"
+    "StockTwits talk 10.1x its 20-day normal"
    ],
-   "reddit": 8,
-   "reddit_prev": 4,
-   "x24": 1.6,
-   "st_rank": 6,
-   "st_x_normal": 9.8,
-   "st_as_of": "2026-12-24T15:33-05:00",
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 16,
+   "st_x_normal": 10.1,
+   "st_as_of": "2026-12-24T19:39-05:00",
    "d1": 3.7,
    "vol": 3.0,
-   "n24": 18,
+   "n24": 17,
    "nonews": false,
    "kind": "talk and price"
-  },
-  {
-   "sym": "UUUU",
-   "name": "Energy Fuels",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 4 days in a row"
-   ],
-   "reddit": 5,
-   "reddit_prev": 2,
-   "x24": 1.0,
-   "st_rank": 18,
-   "st_x_normal": 5.7,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": 3.1,
-   "vol": 1.4,
-   "n24": 0,
-   "nonews": true,
-   "kind": "some of both"
   },
   {
    "sym": "USAR",
@@ -53,17 +34,17 @@
    "flags": [
     "StockTwits talk 4.6x its 20-day normal"
    ],
-   "reddit": 13,
-   "reddit_prev": 9,
-   "x24": 1.4,
-   "st_rank": 4,
+   "reddit": 3,
+   "reddit_prev": 18,
+   "x24": 0.2,
+   "st_rank": 27,
    "st_x_normal": 4.6,
-   "st_as_of": "2026-12-24T15:33-05:00",
+   "st_as_of": "2026-12-24T19:39-05:00",
    "d1": 4.7,
-   "vol": 2.6,
-   "n24": 18,
+   "vol": 2.5,
+   "n24": 19,
    "nonews": false,
-   "kind": "talk and price"
+   "kind": "some of both"
   },
   {
    "sym": "AGLT",
@@ -75,11 +56,11 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 7,
+   "st_rank": null,
    "st_x_normal": 4.7,
    "st_as_of": "2026-12-24T15:33-05:00",
    "d1": 22.8,
-   "vol": 3.3,
+   "vol": 3.1,
    "n24": 0,
    "nonews": true,
    "kind": "talk and price"
@@ -94,106 +75,106 @@
    "reddit": 4,
    "reddit_prev": 1,
    "x24": 0.8,
-   "st_rank": 15,
+   "st_rank": null,
    "st_x_normal": 3.0,
    "st_as_of": "2026-12-24T15:33-05:00",
    "d1": 10.0,
-   "vol": 1.0,
-   "n24": 5,
+   "vol": 0.9,
+   "n24": 6,
    "nonews": false,
    "kind": "talk and price"
   },
   {
-   "sym": "ZS",
-   "name": "Zscaler, Inc.",
+   "sym": "HL",
+   "name": "Hecla Mining Company",
    "group": "abnormal",
    "flags": [
-    "new on StockTwits trending"
+    "StockTwits building 6 days in a row"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 17,
-   "st_x_normal": 1.1,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": 0.8,
-   "vol": 0.2,
-   "n24": 2,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "BROS",
-   "name": "Dutch Bros Inc.",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 10,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": -0.3,
+   "st_rank": 14,
+   "st_x_normal": 1.3,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": -0.4,
    "vol": 0.3,
    "n24": 1,
    "nonews": true,
    "kind": "talk only"
   },
   {
-   "sym": "WYFI",
-   "name": "WhiteFiber, Inc.",
-   "group": "abnormal",
+   "sym": "UUUU",
+   "name": "Energy Fuels",
+   "group": "faint",
    "flags": [
-    "StockTwits building 4 days in a row"
+    "talk still 5.7x normal from earlier, not rising today"
    ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 1.5,
-   "st_as_of": "2026-12-24T09:56-05:00",
-   "d1": -11.2,
-   "vol": 1.6,
-   "n24": 7,
+   "reddit": 2,
+   "reddit_prev": 5,
+   "x24": 0.4,
+   "st_rank": 4,
+   "st_x_normal": 5.7,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": 3.1,
+   "vol": 1.4,
+   "n24": null,
    "nonews": false,
-   "kind": "talk and price"
+   "kind": "some of both"
   },
   {
-   "sym": "COF",
-   "name": "Capital One Financial Corporati",
-   "group": "abnormal",
+   "sym": "AXTI",
+   "name": "AXT Inc",
+   "group": "faint",
    "flags": [
-    "new on StockTwits trending"
+    "talk still 2.7x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 21,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": 0.6,
-   "vol": 0.3,
-   "n24": 3,
+   "st_rank": 9,
+   "st_x_normal": 2.7,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": -3.8,
+   "vol": 0.4,
+   "n24": null,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "ASML",
+   "name": "ASML",
+   "group": "faint",
+   "flags": [
+    "talk still 2.4x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 8,
+   "x24": 0.1,
+   "st_rank": 6,
+   "st_x_normal": 2.4,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": -1.5,
+   "vol": 0.4,
+   "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "KODK",
-   "name": "Eastman Kodak Company",
+   "sym": "CMPS",
+   "name": "COMPASS Pathways Plc - American",
    "group": "faint",
    "flags": [
-    "talk still 5.1x normal from earlier, not rising today"
+    "talk still 2.5x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": null,
-   "st_x_normal": 5.1,
-   "st_as_of": "2026-12-24T09:56-05:00",
-   "d1": 4.4,
-   "vol": 1.6,
+   "st_rank": 2,
+   "st_x_normal": 2.5,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": 3.0,
+   "vol": 0.7,
    "n24": null,
    "nonews": false,
    "kind": "some of both"
@@ -208,7 +189,7 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 8,
+   "st_rank": null,
    "st_x_normal": 2.7,
    "st_as_of": "2026-12-24T15:33-05:00",
    "d1": 0.1,
@@ -218,46 +199,27 @@
    "kind": "talk only"
   },
   {
-   "sym": "ANGX",
-   "name": "Angel Studios, Inc.",
+   "sym": "KLAC",
+   "name": "KLA",
    "group": "faint",
    "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 25,
-   "st_x_normal": 1.6,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": -4.5,
-   "vol": 0.5,
-   "n24": null,
-   "nonews": false,
-   "kind": "some of both"
-  },
-  {
-   "sym": "LRCX",
-   "name": "Lam Research",
-   "group": "faint",
-   "flags": [
-    "talk still 2.1x normal from earlier, not rising today"
+    "talk still 2.0x normal from earlier, not rising today"
    ],
    "reddit": 1,
-   "reddit_prev": 2,
+   "reddit_prev": 1,
    "x24": 0.2,
-   "st_rank": null,
-   "st_x_normal": 2.1,
-   "st_as_of": "2026-12-24T09:56-05:00",
-   "d1": -1.2,
+   "st_rank": 11,
+   "st_x_normal": 2.0,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": -1.4,
    "vol": 0.3,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
   },
   {
-   "sym": "BHVN",
-   "name": "Biohaven Ltd.",
+   "sym": "XLM-USD",
+   "name": "Stellar USD",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -265,11 +227,49 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 1,
+   "st_rank": 26,
    "st_x_normal": 1.0,
-   "st_as_of": "2026-12-24T15:33-05:00",
-   "d1": -1.6,
-   "vol": 0.2,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": 3.8,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "some of both"
+  },
+  {
+   "sym": "NUVB",
+   "name": "Nuvation Bio Inc.",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 12,
+   "st_x_normal": 0.3,
+   "st_as_of": "2026-12-24T19:39-05:00",
+   "d1": -1.1,
+   "vol": 0.3,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "VTI",
+   "name": "Vanguard Total Stock Market ETF",
+   "group": "faint",
+   "flags": [
+    "Reddit: new name"
+   ],
+   "reddit": 11,
+   "reddit_prev": 1,
+   "x24": 2.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 0.7,
+   "vol": 1.0,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
@@ -279,12 +279,11 @@
    "name": "IBM",
    "group": "faint",
    "flags": [
-    "Reddit 3.6x the day before",
-    "Reddit 3.6x its own normal"
+    "Reddit 3.0x its own normal"
    ],
-   "reddit": 18,
-   "reddit_prev": 3,
-   "x24": 3.6,
+   "reddit": 15,
+   "reddit_prev": 8,
+   "x24": 1.9,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
@@ -302,13 +301,13 @@
     "Reddit 4.6x its own normal"
    ],
    "reddit": 23,
-   "reddit_prev": 22,
-   "x24": 1.0,
+   "reddit_prev": 15,
+   "x24": 1.5,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
    "d1": 12.0,
-   "vol": 4.3,
+   "vol": 4.1,
    "n24": null,
    "nonews": false,
    "kind": "talk and price"
