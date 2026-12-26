@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-25T19:13-05:00",
- "updated_et": "Friday, Dec 25, 2026, 7:13 PM ET",
+ "updated": "2026-12-26T01:12-05:00",
+ "updated_et": "Saturday, Dec 26, 2026, 1:12 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,8 +9,8 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "TGT",
-   "name": "Target Corporation",
+   "sym": "NDAQ",
+   "name": "Nasdaq, Inc.",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
@@ -18,32 +18,32 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 2,
-   "st_x_normal": 1.1,
-   "st_as_of": "2026-12-25T19:13-05:00",
-   "d1": 0.0,
+   "st_rank": 7,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": -0.0,
    "vol": null,
    "n24": 2,
    "nonews": true,
    "kind": "talk only"
   },
   {
-   "sym": "CRWD",
-   "name": "CrowdStrike",
+   "sym": "PDD",
+   "name": "Pinduoduo",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
    ],
-   "reddit": 2,
+   "reddit": 1,
    "reddit_prev": 1,
-   "x24": 0.4,
-   "st_rank": 8,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-25T19:13-05:00",
-   "d1": -0.0,
+   "x24": 0.2,
+   "st_rank": 16,
+   "st_x_normal": 0.5,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": 0.0,
    "vol": null,
-   "n24": 7,
-   "nonews": false,
+   "n24": 1,
+   "nonews": true,
    "kind": "talk only"
   },
   {
@@ -51,19 +51,39 @@
    "name": "Peanut the Squirrel USD",
    "group": "faint",
    "flags": [
-    "talk still 51.0x normal from earlier, not rising today"
+    "talk still 38.5x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 1,
-   "st_x_normal": 51.0,
-   "st_as_of": "2026-12-25T19:13-05:00",
-   "d1": -32.7,
+   "st_rank": 17,
+   "st_x_normal": 38.5,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": -34.5,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk and price"
+  },
+  {
+   "sym": "XIFR",
+   "name": "XPLR Infrastructure, LP",
+   "group": "faint",
+   "flags": [
+    "talk still 11.9x normal from earlier, not rising today",
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 21,
+   "st_x_normal": 11.9,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
   },
   {
    "sym": "MP",
@@ -75,7 +95,7 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 23,
+   "st_rank": null,
    "st_x_normal": 10.2,
    "st_as_of": "2026-12-25T19:13-05:00",
    "d1": -0.0,
@@ -92,9 +112,9 @@
     "talk still 5.7x normal from earlier, not rising today"
    ],
    "reddit": 1,
-   "reddit_prev": 2,
+   "reddit_prev": 1,
    "x24": 0.2,
-   "st_rank": 14,
+   "st_rank": null,
    "st_x_normal": 5.7,
    "st_as_of": "2026-12-25T19:13-05:00",
    "d1": 0.0,
@@ -104,23 +124,23 @@
    "kind": "talk only"
   },
   {
-   "sym": "AGLT",
-   "name": "Agility Robotics, Inc.",
+   "sym": "STOCKTWITS",
+   "name": "",
    "group": "faint",
    "flags": [
-    "talk still 4.5x normal from earlier, not rising today"
+    "on StockTwits trending"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": null,
-   "st_x_normal": 4.5,
-   "st_as_of": "2026-12-25T15:15-05:00",
-   "d1": -0.0,
+   "st_rank": 27,
+   "st_x_normal": 2.0,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": null,
    "vol": null,
    "n24": null,
    "nonews": false,
-   "kind": "talk only"
+   "kind": ""
   },
   {
    "sym": "NUAI",
@@ -132,7 +152,7 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 22,
+   "st_rank": null,
    "st_x_normal": 2.6,
    "st_as_of": "2026-12-25T19:13-05:00",
    "d1": -0.0,
@@ -151,7 +171,7 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 17,
+   "st_rank": null,
    "st_x_normal": 2.1,
    "st_as_of": "2026-12-25T19:13-05:00",
    "d1": 0.0,
@@ -161,45 +181,7 @@
    "kind": "talk only"
   },
   {
-   "sym": "ASML",
-   "name": "ASML",
-   "group": "faint",
-   "flags": [
-    "talk still 2.4x normal from earlier, not rising today"
-   ],
-   "reddit": 2,
-   "reddit_prev": 1,
-   "x24": 0.4,
-   "st_rank": null,
-   "st_x_normal": 2.4,
-   "st_as_of": "2026-12-25T15:15-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "MO",
-   "name": "Altria Group",
-   "group": "faint",
-   "flags": [
-    "talk still 2.0x normal from earlier, not rising today"
-   ],
-   "reddit": 1,
-   "reddit_prev": 0,
-   "x24": 0.2,
-   "st_rank": null,
-   "st_x_normal": 2.0,
-   "st_as_of": "2026-12-25T15:15-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "ZIMLAB.NSE",
+   "sym": "POL-USD",
    "name": "",
    "group": "faint",
    "flags": [
@@ -208,9 +190,9 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 30,
-   "st_x_normal": 1.0,
-   "st_as_of": "2026-12-25T19:13-05:00",
+   "st_rank": 25,
+   "st_x_normal": 1.4,
+   "st_as_of": "2026-12-26T01:12-05:00",
    "d1": null,
    "vol": null,
    "n24": null,
@@ -218,8 +200,8 @@
    "kind": ""
   },
   {
-   "sym": "CHPT",
-   "name": "ChargePoint Holdings, Inc.",
+   "sym": "NIFTY50.NSE",
+   "name": "",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -227,9 +209,28 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 4,
-   "st_x_normal": 0.4,
-   "st_as_of": "2026-12-25T19:13-05:00",
+   "st_rank": 23,
+   "st_x_normal": 0.8,
+   "st_as_of": "2026-12-26T01:12-05:00",
+   "d1": null,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": ""
+  },
+  {
+   "sym": "SNY",
+   "name": "Sanofi",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 20,
+   "st_x_normal": 0.6,
+   "st_as_of": "2026-12-26T01:12-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": null,
@@ -241,11 +242,11 @@
    "name": "Alamos Gold",
    "group": "faint",
    "flags": [
-    "Reddit 3.2x the day before"
+    "Reddit 3.6x the day before"
    ],
-   "reddit": 19,
-   "reddit_prev": 6,
-   "x24": 3.2,
+   "reddit": 18,
+   "reddit_prev": 4,
+   "x24": 3.6,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
