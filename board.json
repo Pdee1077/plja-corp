@@ -1,13 +1,127 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-26T08:25-05:00",
- "updated_et": "Saturday, Dec 26, 2026, 8:25 AM ET",
+ "updated": "2026-12-26T13:18-05:00",
+ "updated_et": "Saturday, Dec 26, 2026, 1:18 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
  "stale_after_minutes": 90,
  "refresh_minutes": 15,
  "rows": [
+  {
+   "sym": "JACK",
+   "name": "Jack In The Box Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 19,
+   "st_x_normal": 0.7,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "INTU",
+   "name": "Intuit Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 22,
+   "st_x_normal": 0.5,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "WHR",
+   "name": "Whirlpool Corporation",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 18,
+   "st_x_normal": 0.3,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 1,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "CGEM",
+   "name": "Cullinan Therapeutics, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 19.6x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 14,
+   "st_x_normal": 19.6,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PNUT-USD",
+   "name": "Peanut the Squirrel USD",
+   "group": "faint",
+   "flags": [
+    "talk still 10.4x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 9,
+   "st_x_normal": 10.4,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": -51.5,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "VST",
+   "name": "Vistra",
+   "group": "faint",
+   "flags": [
+    "talk still 4.7x normal from earlier, not rising today"
+   ],
+   "reddit": 1,
+   "reddit_prev": 1,
+   "x24": 0.2,
+   "st_rank": 29,
+   "st_x_normal": 4.7,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
   {
    "sym": "AGLT",
    "name": "Agility Robotics, Inc.",
@@ -18,10 +132,29 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 13,
+   "st_rank": null,
    "st_x_normal": 4.5,
    "st_as_of": "2026-12-26T08:25-05:00",
    "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "USAR",
+   "name": "USA Rare Earth, Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 3.3x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 25,
+   "st_x_normal": 3.3,
+   "st_as_of": "2026-12-26T13:18-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -37,7 +170,7 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 18,
+   "st_rank": null,
    "st_x_normal": 3.7,
    "st_as_of": "2026-12-26T08:25-05:00",
    "d1": 0.0,
@@ -45,196 +178,6 @@
    "n24": null,
    "nonews": false,
    "kind": "talk only"
-  },
-  {
-   "sym": "EURGBP",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 15,
-   "st_x_normal": 2.7,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "RELIANCE.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 23,
-   "st_x_normal": 1.7,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "INA.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 27,
-   "st_x_normal": 1.3,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "SUNPHARMA.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 22,
-   "st_x_normal": 1.2,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "HHIS.TSX",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 17,
-   "st_x_normal": 1.0,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "SARTELE.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 21,
-   "st_x_normal": 1.0,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "NITINFIRE.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 20,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "MARUTI.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 24,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "GLOBAL.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 26,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "PRESTIGE.NSE",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 25,
-   "st_x_normal": 0.3,
-   "st_as_of": "2026-12-26T08:25-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
   }
  ]
 }
