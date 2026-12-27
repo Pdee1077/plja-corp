@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-26T17:03-05:00",
- "updated_et": "Saturday, Dec 26, 2026, 5:03 PM ET",
+ "updated": "2026-12-26T20:23-05:00",
+ "updated_et": "Saturday, Dec 26, 2026, 8:23 PM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,8 +9,8 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "HACK",
-   "name": "Amplify Cybersecurity ETF",
+   "sym": "LITE",
+   "name": "Lumentum Holdings Inc.",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
@@ -18,37 +18,37 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 4,
-   "st_x_normal": 1.0,
-   "st_as_of": "2026-12-26T17:03-05:00",
+   "st_rank": 28,
+   "st_x_normal": 1.4,
+   "st_as_of": "2026-12-26T20:23-05:00",
    "d1": -0.0,
+   "vol": null,
+   "n24": 1,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "HPE",
+   "name": "Hewlett Packard Enterprise Comp",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 23,
+   "st_x_normal": 0.5,
+   "st_as_of": "2026-12-26T20:23-05:00",
+   "d1": 0.0,
    "vol": null,
    "n24": 0,
    "nonews": true,
    "kind": "talk only"
   },
   {
-   "sym": "F",
-   "name": "Ford",
-   "group": "abnormal",
-   "flags": [
-    "new on StockTwits trending"
-   ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": 24,
-   "st_x_normal": 0.8,
-   "st_as_of": "2026-12-26T17:03-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "GEV",
-   "name": "GE Vernova Inc.",
+   "sym": "SLS",
+   "name": "SELLAS Life Sciences Group, Inc",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
@@ -56,70 +56,32 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 15,
+   "st_rank": 1,
+   "st_x_normal": 0.5,
+   "st_as_of": "2026-12-26T20:23-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "CIEN",
+   "name": "Ciena Corporation",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 14,
    "st_x_normal": 0.4,
-   "st_as_of": "2026-12-26T17:03-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 1,
-   "nonews": true,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CGEM",
-   "name": "Cullinan Therapeutics, Inc.",
-   "group": "faint",
-   "flags": [
-    "talk still 19.6x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 19.6,
-   "st_as_of": "2026-12-26T13:18-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "PNUT-USD",
-   "name": "Peanut the Squirrel USD",
-   "group": "faint",
-   "flags": [
-    "talk still 10.4x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 10.4,
-   "st_as_of": "2026-12-26T13:18-05:00",
-   "d1": -52.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk and price"
-  },
-  {
-   "sym": "VST",
-   "name": "Vistra",
-   "group": "faint",
-   "flags": [
-    "talk still 4.7x normal from earlier, not rising today"
-   ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": null,
-   "st_x_normal": 4.7,
-   "st_as_of": "2026-12-26T13:18-05:00",
+   "st_as_of": "2026-12-26T20:23-05:00",
    "d1": -0.0,
    "vol": null,
-   "n24": null,
-   "nonews": false,
+   "n24": 0,
+   "nonews": true,
    "kind": "talk only"
   },
   {
@@ -132,86 +94,10 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 12,
+   "st_rank": null,
    "st_x_normal": 3.6,
    "st_as_of": "2026-12-26T17:03-05:00",
    "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "USAR",
-   "name": "USA Rare Earth, Inc.",
-   "group": "faint",
-   "flags": [
-    "talk still 3.3x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 3.3,
-   "st_as_of": "2026-12-26T13:18-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AOMC",
-   "name": "American Ocean Minerals Corpora",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 20,
-   "st_x_normal": 0.9,
-   "st_as_of": "2026-12-26T17:03-05:00",
-   "d1": -0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "AUDJPY",
-   "name": "",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 28,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-26T17:03-05:00",
-   "d1": null,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": ""
-  },
-  {
-   "sym": "NNE",
-   "name": "Nano Nuclear Energy Inc.",
-   "group": "faint",
-   "flags": [
-    "on StockTwits trending"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 23,
-   "st_x_normal": 0.4,
-   "st_as_of": "2026-12-26T17:03-05:00",
-   "d1": -0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -222,11 +108,12 @@
    "name": "Vanguard Group, Inc. - Vanguard Total Wo",
    "group": "faint",
    "flags": [
+    "Reddit 3.0x the day before",
     "Reddit: new name"
    ],
-   "reddit": 12,
+   "reddit": 15,
    "reddit_prev": 1,
-   "x24": 2.4,
+   "x24": 3.0,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
