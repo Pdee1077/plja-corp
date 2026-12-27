@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-27T02:42-05:00",
- "updated_et": "Sunday, Dec 27, 2026, 2:42 AM ET",
+ "updated": "2026-12-27T09:51-05:00",
+ "updated_et": "Sunday, Dec 27, 2026, 9:51 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -13,14 +13,14 @@
    "name": "XPLR Infrastructure, LP",
    "group": "faint",
    "flags": [
-    "talk still 12.5x normal from earlier, not rising today"
+    "talk still 11.2x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 25,
-   "st_x_normal": 12.5,
-   "st_as_of": "2026-12-27T02:42-05:00",
+   "st_rank": 15,
+   "st_x_normal": 11.2,
+   "st_as_of": "2026-12-27T09:51-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": null,
@@ -28,18 +28,94 @@
    "kind": "talk only"
   },
   {
-   "sym": "UUUU",
-   "name": "Energy Fuels Inc",
+   "sym": "ONDO-USD",
+   "name": "Ondo USD",
    "group": "faint",
    "flags": [
-    "talk still 5.8x normal from earlier, not rising today"
+    "talk still 11.1x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 24,
-   "st_x_normal": 5.8,
-   "st_as_of": "2026-12-27T02:42-05:00",
+   "st_rank": 28,
+   "st_x_normal": 11.1,
+   "st_as_of": "2026-12-27T09:51-05:00",
+   "d1": 0.5,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PNUT-USD",
+   "name": "Peanut the Squirrel USD",
+   "group": "faint",
+   "flags": [
+    "talk still 6.3x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 13,
+   "st_x_normal": 6.3,
+   "st_as_of": "2026-12-27T09:51-05:00",
+   "d1": -51.2,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk and price"
+  },
+  {
+   "sym": "AXTI",
+   "name": "AXT Inc",
+   "group": "faint",
+   "flags": [
+    "talk still 2.4x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 8,
+   "st_x_normal": 2.4,
+   "st_as_of": "2026-12-27T09:51-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "ALM",
+   "name": "Almonty Industries Inc.",
+   "group": "faint",
+   "flags": [
+    "talk still 2.3x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 9,
+   "st_x_normal": 2.3,
+   "st_as_of": "2026-12-27T09:51-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "FIGR",
+   "name": "Figure Technology Solutions, In",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 12,
+   "st_x_normal": 0.9,
+   "st_as_of": "2026-12-27T09:51-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": null,
@@ -51,12 +127,12 @@
    "name": "iShares Trust - iShares 0-3 Month Treasu",
    "group": "faint",
    "flags": [
-    "Reddit 4.8x the day before",
-    "Reddit 3.7x its own normal"
+    "Reddit 4.0x the day before",
+    "Reddit 3.3x its own normal"
    ],
-   "reddit": 24,
-   "reddit_prev": 5,
-   "x24": 4.8,
+   "reddit": 20,
+   "reddit_prev": 4,
+   "x24": 4.0,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
@@ -65,6 +141,25 @@
    "n24": null,
    "nonews": false,
    "kind": "talk only"
+  },
+  {
+   "sym": "USDCHF",
+   "name": "",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 30,
+   "st_x_normal": 0.6,
+   "st_as_of": "2026-12-27T09:51-05:00",
+   "d1": null,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": ""
   }
  ]
 }
