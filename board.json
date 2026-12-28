@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2026-12-27T21:45-05:00",
- "updated_et": "Sunday, Dec 27, 2026, 9:45 PM ET",
+ "updated": "2026-12-28T05:27-05:00",
+ "updated_et": "Monday, Dec 28, 2026, 5:27 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,21 +9,41 @@
  "refresh_minutes": 15,
  "rows": [
   {
+   "sym": "USAR",
+   "name": "USA Rare Earth",
+   "group": "abnormal",
+   "flags": [
+    "StockTwits building 6 days in a row",
+    "Reddit: new name"
+   ],
+   "reddit": 10,
+   "reddit_prev": 1,
+   "x24": 2.0,
+   "st_rank": 2,
+   "st_x_normal": 3.7,
+   "st_as_of": "2026-12-28T05:27-05:00",
+   "d1": 0.0,
+   "vol": null,
+   "n24": 3,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
    "sym": "NVDA",
    "name": "NVIDIA",
    "group": "abnormal",
    "flags": [
-    "Reddit 3.2x the day before"
+    "Reddit 3.7x the day before"
    ],
-   "reddit": 79,
-   "reddit_prev": 25,
-   "x24": 3.2,
+   "reddit": 106,
+   "reddit_prev": 29,
+   "x24": 3.7,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
    "d1": -0.0,
    "vol": null,
-   "n24": 50,
+   "n24": 49,
    "nonews": false,
    "kind": "talk only"
   },
@@ -32,38 +52,19 @@
    "name": "MP Materials Corp.",
    "group": "faint",
    "flags": [
-    "talk still 11.0x normal from earlier, not rising today"
+    "talk still 11.2x normal from earlier, not rising today"
    ],
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 5,
-   "st_x_normal": 11.0,
-   "st_as_of": "2026-12-27T21:45-05:00",
+   "st_rank": 13,
+   "st_x_normal": 11.2,
+   "st_as_of": "2026-12-28T05:27-05:00",
    "d1": -0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
    "kind": "talk only"
-  },
-  {
-   "sym": "ONDO-USD",
-   "name": "Ondo USD",
-   "group": "faint",
-   "flags": [
-    "talk still 9.0x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 9.0,
-   "st_as_of": "2026-12-27T17:57-05:00",
-   "d1": -2.4,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "some of both"
   },
   {
    "sym": "UUUU",
@@ -72,51 +73,13 @@
    "flags": [
     "talk still 5.6x normal from earlier, not rising today"
    ],
-   "reddit": 2,
+   "reddit": 4,
    "reddit_prev": 0,
-   "x24": 0.4,
-   "st_rank": 6,
+   "x24": 0.8,
+   "st_rank": 30,
    "st_x_normal": 5.6,
-   "st_as_of": "2026-12-27T21:45-05:00",
+   "st_as_of": "2026-12-28T05:27-05:00",
    "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "USAR",
-   "name": "USA Rare Earth",
-   "group": "faint",
-   "flags": [
-    "talk still 3.4x normal from earlier, not rising today"
-   ],
-   "reddit": 2,
-   "reddit_prev": 1,
-   "x24": 0.4,
-   "st_rank": 3,
-   "st_x_normal": 3.4,
-   "st_as_of": "2026-12-27T21:45-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "ASML",
-   "name": "ASML",
-   "group": "faint",
-   "flags": [
-    "talk still 2.3x normal from earlier, not rising today"
-   ],
-   "reddit": 2,
-   "reddit_prev": 2,
-   "x24": 0.4,
-   "st_rank": 16,
-   "st_x_normal": 2.3,
-   "st_as_of": "2026-12-27T21:45-05:00",
-   "d1": -0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -130,11 +93,11 @@
     "talk still 2.1x normal from earlier, not rising today"
    ],
    "reddit": 1,
-   "reddit_prev": 1,
+   "reddit_prev": 0,
    "x24": 0.2,
-   "st_rank": 14,
+   "st_rank": 8,
    "st_x_normal": 2.1,
-   "st_as_of": "2026-12-27T21:45-05:00",
+   "st_as_of": "2026-12-28T05:27-05:00",
    "d1": -0.0,
    "vol": null,
    "n24": null,
@@ -142,18 +105,76 @@
    "kind": "talk only"
   },
   {
+   "sym": "ONDS",
+   "name": "Ondas Inc",
+   "group": "faint",
+   "flags": [
+    "talk still 2.1x normal from earlier, not rising today"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 9,
+   "st_x_normal": 2.1,
+   "st_as_of": "2026-12-28T05:27-05:00",
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "USDJPY",
+   "name": "",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 4,
+   "st_x_normal": 0.9,
+   "st_as_of": "2026-12-28T05:27-05:00",
+   "d1": null,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": ""
+  },
+  {
    "sym": "MU",
    "name": "Micron Technology",
    "group": "faint",
    "flags": [
-    "Reddit 3.0x the day before"
+    "Reddit 4.2x the day before"
    ],
-   "reddit": 15,
+   "reddit": 21,
    "reddit_prev": 5,
-   "x24": 3.0,
-   "st_rank": 9,
-   "st_x_normal": 0.7,
-   "st_as_of": "2026-12-27T21:45-05:00",
+   "x24": 4.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "MSTR",
+   "name": "MicroStrategy",
+   "group": "faint",
+   "flags": [
+    "Reddit 4.2x the day before",
+    "Reddit: new name"
+   ],
+   "reddit": 21,
+   "reddit_prev": 0,
+   "x24": 4.2,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
    "d1": -0.0,
    "vol": null,
    "n24": null,
@@ -167,12 +188,12 @@
    "flags": [
     "Reddit: new name"
    ],
-   "reddit": 10,
+   "reddit": 12,
    "reddit_prev": 1,
-   "x24": 2.0,
+   "x24": 2.4,
    "st_rank": null,
-   "st_x_normal": 0.5,
-   "st_as_of": "2026-12-27T17:57-05:00",
+   "st_x_normal": null,
+   "st_as_of": null,
    "d1": -0.0,
    "vol": null,
    "n24": null,
@@ -186,9 +207,9 @@
    "flags": [
     "Reddit: new name"
    ],
-   "reddit": 14,
-   "reddit_prev": 1,
-   "x24": 2.8,
+   "reddit": 11,
+   "reddit_prev": 2,
+   "x24": 2.2,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
@@ -199,19 +220,38 @@
    "kind": "talk only"
   },
   {
-   "sym": "MSTR",
-   "name": "MicroStrategy",
+   "sym": "MAGA",
+   "name": "ETF Series Solutions Trust - Point Bridg",
    "group": "faint",
    "flags": [
     "Reddit: new name"
    ],
-   "reddit": 12,
-   "reddit_prev": 1,
-   "x24": 2.4,
+   "reddit": 10,
+   "reddit_prev": 2,
+   "x24": 2.0,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
    "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "NBIS",
+   "name": "Nebius Group",
+   "group": "faint",
+   "flags": [
+    "Reddit: new name"
+   ],
+   "reddit": 10,
+   "reddit_prev": 1,
+   "x24": 2.0,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
