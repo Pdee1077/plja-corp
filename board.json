@@ -1,7 +1,7 @@
 {
  "version": "2026.11.27.1",
- "updated": "2027-01-01T19:35-05:00",
- "updated_et": "Friday, Jan 1, 2027, 7:35 PM ET",
+ "updated": "2027-01-02T02:02-05:00",
+ "updated_et": "Saturday, Jan 2, 2027, 2:02 AM ET",
  "disclaimer": "Research and education only. Not investment advice.",
  "sources": "Reddit mention counts: ApeWisdom. Trending ranks and talk volume: StockTwits (ranks and scores only; no post text). Prices: Yahoo Finance. News flags use a headline count, not copied articles.",
  "refresh": "A job tries to update this file every 15 minutes. GitHub can delay scheduled runs, so a Cloudflare Worker cron is also used when it is deployed. A snapshot older than 90 minutes on a weekday is stale.",
@@ -9,18 +9,18 @@
  "refresh_minutes": 15,
  "rows": [
   {
-   "sym": "BROS",
-   "name": "Dutch Bros Inc.",
+   "sym": "USO",
+   "name": "United States Commodity Funds LLC - Unit",
    "group": "abnormal",
    "flags": [
-    "StockTwits building 5 days in a row"
+    "Reddit 3.0x its own normal"
    ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 16,
-   "st_x_normal": 1.8,
-   "st_as_of": "2027-01-01T19:35-05:00",
+   "reddit": 15,
+   "reddit_prev": 7,
+   "x24": 2.1,
+   "st_rank": 3,
+   "st_x_normal": 1.9,
+   "st_as_of": "2027-01-02T02:02-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": 0,
@@ -28,46 +28,27 @@
    "kind": "talk only"
   },
   {
-   "sym": "BYDDY",
-   "name": "BYD Co., Ltd.",
+   "sym": "XLE",
+   "name": "SSgA Active Trust - SSgA Energy Select S",
    "group": "abnormal",
    "flags": [
     "StockTwits building 5 days in a row"
    ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 1.8,
-   "st_as_of": "2027-01-01T13:59-05:00",
-   "d1": 0.0,
+   "reddit": 2,
+   "reddit_prev": 1,
+   "x24": 0.4,
+   "st_rank": 12,
+   "st_x_normal": 1.5,
+   "st_as_of": "2027-01-02T02:02-05:00",
+   "d1": -0.0,
    "vol": null,
-   "n24": 2,
+   "n24": 1,
    "nonews": true,
    "kind": "talk only"
   },
   {
-   "sym": "AGNC",
-   "name": "AGNC Investment Corp.",
-   "group": "abnormal",
-   "flags": [
-    "StockTwits building 7 days in a row"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": 20,
-   "st_x_normal": 1.1,
-   "st_as_of": "2027-01-01T19:35-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": 3,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "ALAB",
-   "name": "Astera Labs, Inc.",
+   "sym": "KWEB",
+   "name": "KraneShares CSI China Internet ",
    "group": "abnormal",
    "flags": [
     "new on StockTwits trending"
@@ -75,10 +56,29 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 28,
-   "st_x_normal": 0.6,
-   "st_as_of": "2027-01-01T19:35-05:00",
+   "st_rank": 16,
+   "st_x_normal": 1.2,
+   "st_as_of": "2027-01-02T02:02-05:00",
    "d1": 0.0,
+   "vol": null,
+   "n24": 0,
+   "nonews": true,
+   "kind": "talk only"
+  },
+  {
+   "sym": "CMG",
+   "name": "Chipotle Mexican Grill, Inc.",
+   "group": "abnormal",
+   "flags": [
+    "new on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 23,
+   "st_x_normal": 0.3,
+   "st_as_of": "2027-01-02T02:02-05:00",
+   "d1": -0.0,
    "vol": null,
    "n24": 1,
    "nonews": true,
@@ -94,9 +94,9 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 29,
+   "st_rank": 24,
    "st_x_normal": 2.6,
-   "st_as_of": "2027-01-01T19:35-05:00",
+   "st_as_of": "2027-01-02T02:02-05:00",
    "d1": 0.0,
    "vol": null,
    "n24": null,
@@ -104,65 +104,8 @@
    "kind": "talk only"
   },
   {
-   "sym": "MP",
-   "name": "MP Materials Corp.",
-   "group": "faint",
-   "flags": [
-    "talk still 2.8x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 2.8,
-   "st_as_of": "2027-01-01T13:59-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "FTNT",
-   "name": "Fortinet",
-   "group": "faint",
-   "flags": [
-    "talk still 2.4x normal from earlier, not rising today"
-   ],
-   "reddit": 1,
-   "reddit_prev": 1,
-   "x24": 0.2,
-   "st_rank": null,
-   "st_x_normal": 2.4,
-   "st_as_of": "2027-01-01T13:59-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "CIBR",
-   "name": "First Trust NASDAQ Cybersecurit",
-   "group": "faint",
-   "flags": [
-    "talk still 2.0x normal from earlier, not rising today"
-   ],
-   "reddit": 0,
-   "reddit_prev": null,
-   "x24": null,
-   "st_rank": null,
-   "st_x_normal": 2.0,
-   "st_as_of": "2027-01-01T13:59-05:00",
-   "d1": 0.0,
-   "vol": null,
-   "n24": null,
-   "nonews": false,
-   "kind": "talk only"
-  },
-  {
-   "sym": "EBS",
-   "name": "Emergent BioSolutions Inc.",
+   "sym": "UAL",
+   "name": "United Airlines Holdings, Inc.",
    "group": "faint",
    "flags": [
     "on StockTwits trending"
@@ -170,10 +113,29 @@
    "reddit": 0,
    "reddit_prev": null,
    "x24": null,
-   "st_rank": 19,
-   "st_x_normal": 0.4,
-   "st_as_of": "2027-01-01T19:35-05:00",
+   "st_rank": 2,
+   "st_x_normal": 1.3,
+   "st_as_of": "2027-01-02T02:02-05:00",
    "d1": 0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "PATH",
+   "name": "UiPath, Inc.",
+   "group": "faint",
+   "flags": [
+    "on StockTwits trending"
+   ],
+   "reddit": 0,
+   "reddit_prev": null,
+   "x24": null,
+   "st_rank": 21,
+   "st_x_normal": 0.2,
+   "st_as_of": "2027-01-02T02:02-05:00",
+   "d1": -0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
@@ -186,13 +148,32 @@
    "flags": [
     "Reddit: new name"
    ],
-   "reddit": 11,
+   "reddit": 13,
    "reddit_prev": 1,
-   "x24": 2.2,
+   "x24": 2.6,
    "st_rank": null,
    "st_x_normal": null,
    "st_as_of": null,
    "d1": -0.0,
+   "vol": null,
+   "n24": null,
+   "nonews": false,
+   "kind": "talk only"
+  },
+  {
+   "sym": "TSM",
+   "name": "TSMC",
+   "group": "faint",
+   "flags": [
+    "Reddit: new name"
+   ],
+   "reddit": 12,
+   "reddit_prev": 1,
+   "x24": 2.4,
+   "st_rank": null,
+   "st_x_normal": null,
+   "st_as_of": null,
+   "d1": 0.0,
    "vol": null,
    "n24": null,
    "nonews": false,
